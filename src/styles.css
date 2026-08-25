@@ -1,0 +1,174 @@
+/* You can add global styles to this file, and also import other style files */
+
+:root {
+  --bg-black: #0c0710;
+  --bg-dark: #170b28;
+  --purple-deep: #2c1052;
+  --purple: #5b1fa0;
+  --purple-mid: #7b2fd6;
+  --purple-bright: #9b4dff;
+  --purple-light: #c9a3ff;
+  --pink-neon: #ff3d78;
+  --white: #faf6ff;
+  --muted: #c9b8e0;
+  --font-display: 'Anton', 'Arial Narrow', sans-serif;
+  --font-script: 'Permanent Marker', cursive;
+  --font-body: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--bg-black);
+  color: var(--white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- Shared layout utility ---------- */
+
+.wrap {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+/* ---------- Shared typography ---------- */
+
+.accent {
+  color: var(--purple-bright);
+}
+
+.script {
+  font-family: var(--font-script);
+  color: var(--pink-neon);
+  text-shadow: 0 0 12px rgba(255, 61, 120, 0.55), 0 0 2px rgba(255, 61, 120, 0.8);
+  font-weight: 400;
+}
+
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--purple-bright);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  margin: 0 0 0.75rem;
+}
+
+.kicker__line {
+  display: inline-block;
+  width: 2.5rem;
+  height: 2px;
+  background: var(--purple-bright);
+}
+
+.kicker--center {
+  justify-content: center;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: clamp(1.8rem, 4vw, 2.75rem);
+  line-height: 1.15;
+  margin: 0 0 1.25rem;
+  color: var(--white);
+}
+
+.section-title--center {
+  text-align: center;
+}
+
+.section-heading {
+  text-align: center;
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0 0 2.5rem;
+}
+
+.section-heading__ornament {
+  color: var(--purple-bright);
+  font-size: 1.5rem;
+}
+
+/* ---------- Shared buttons ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn--primary {
+  background: var(--purple-bright);
+  color: var(--white);
+}
+
+.btn--primary:hover {
+  background: var(--purple-mid);
+}
+
+.btn--ghost {
+  background: rgba(250, 246, 255, 0.08);
+  color: var(--white);
+  border-color: rgba(250, 246, 255, 0.35);
+}
+
+.btn--ghost:hover {
+  background: rgba(250, 246, 255, 0.16);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--white);
+  border-color: var(--purple-bright);
+}
+
+.btn--outline:hover {
+  background: var(--purple-bright);
+}
+
+.btn--light {
+  border-color: rgba(250, 246, 255, 0.6);
+}
+
+.btn--light:hover {
+  background: var(--white);
+  color: var(--purple-deep);
+}

@@ -1,0 +1,14 @@
+<section class="schedule wrap" id="programacao">
+  <p class="kicker kicker--center">Programação <span class="kicker__line"></span></p>
+  <h2 class="section-title section-title--center">Como é o <span class="accent">grande dia</span></h2>
+
+  <div class="schedule__grid">
+    @for (item of scheduleItems; track item.title) {
+      <div class="schedule__card">
+        <span class="schedule__time">{{ item.time }}</span>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.description }}</p>
+      </div>
+    }
+  </div>
+</section>

@@ -1,0 +1,25 @@
+<header class="header">
+  <div class="header__inner wrap">
+    <a href="#top" class="brand" (click)="closeMenu()">
+      <img class="brand__logo" src="images/logo.png" alt="Cavalgada Cangaia de Jegue">
+    </a>
+
+    <nav class="nav" [class.nav--open]="menuOpen()">
+      @for (link of navLinks; track link.href) {
+        <a [href]="link.href" (click)="closeMenu()">{{ link.label }}</a>
+      }
+      <a class="btn btn--primary nav__cta" href="#contato" (click)="closeMenu()">Fale Conosco</a>
+    </nav>
+
+    <button
+      type="button"
+      class="menu-toggle"
+      [class.menu-toggle--open]="menuOpen()"
+      (click)="toggleMenu()"
+      aria-label="Abrir menu de navegação"
+      [attr.aria-expanded]="menuOpen()"
+    >
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>

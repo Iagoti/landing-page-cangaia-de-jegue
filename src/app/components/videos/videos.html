@@ -1,0 +1,35 @@
+<section class="videos" id="videos">
+  <div class="videos__inner wrap">
+    <div class="videos__intro">
+      <h2 class="section-title">Vídeos da<br><span class="accent">Cavalgada</span></h2>
+      <p>
+        Reviva os melhores momentos de cada edição! Assista aos vídeos oficiais ou baixe
+        para compartilhar com a família e os amigos.
+      </p>
+      <a class="btn btn--outline btn--light" href="#">
+        Ver Todos os Vídeos
+        <svg viewBox="0 0 24 24" fill="none" width="16" height="16"><circle cx="12" cy="12" r="9.2" stroke="currentColor" stroke-width="1.6"/><path d="M10 8.5l6 3.5-6 3.5v-7Z" fill="currentColor"/></svg>
+      </a>
+    </div>
+
+    <div class="videos__grid">
+      @for (video of videos; track video.title) {
+        <div class="video-card">
+          <div class="video-card__thumb">
+            <img [src]="video.thumb" [alt]="video.title" loading="lazy">
+            <span class="video-card__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M10 8.5l6 3.5-6 3.5v-7Z" fill="currentColor"/></svg>
+            </span>
+          </div>
+          <div class="video-card__footer">
+            <span>{{ video.title }}</span>
+            <a [href]="video.downloadHref">
+              <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 20h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Baixar
+            </a>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

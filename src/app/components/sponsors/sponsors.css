@@ -1,0 +1,50 @@
+:host {
+  display: block;
+  background: var(--bg-dark);
+}
+
+.sponsors {
+  padding-block: 5rem;
+  text-align: center;
+}
+
+.sponsors__grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.sponsor-card {
+  background: var(--white);
+  color: var(--purple-deep);
+  border-radius: 0.75rem;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.sponsor-card span {
+  font-size: 1.8rem;
+}
+
+.sponsors__cta {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .sponsors__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .sponsors__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
