@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 interface VideoItem {
   thumb: string;
@@ -8,7 +9,7 @@ interface VideoItem {
 
 @Component({
   selector: 'app-videos',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './videos.html',
   styleUrl: './videos.css',
 })

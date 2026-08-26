@@ -1,0 +1,14 @@
+<section class="media-page wrap">
+  <a class="media-page__back" routerLink="/">
+    <svg viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M15 4 7 12l8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Voltar para o início
+  </a>
+
+  <p class="section-heading">
+    <span class="section-heading__ornament">«</span>
+    Todas as Fotos
+    <span class="section-heading__ornament">»</span>
+  </p>
+
+  <app-media-grid kind="foto" [items]="items()" [loading]="loading()" />
+</section>

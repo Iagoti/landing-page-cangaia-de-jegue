@@ -1,0 +1,19 @@
+:host {
+  display: block;
+  min-height: 60vh;
+  padding-block: 3rem 5rem;
+}
+
+.media-page__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--purple-light);
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.media-page__back:hover {
+  color: var(--white);
+}

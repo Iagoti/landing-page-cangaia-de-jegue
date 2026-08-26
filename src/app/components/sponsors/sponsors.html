@@ -8,8 +8,7 @@
   <div class="sponsors__grid">
     @for (sponsor of sponsors; track sponsor.name) {
       <div class="sponsor-card">
-        <span aria-hidden="true">{{ sponsor.icon }}</span>
-        {{ sponsor.name }}
+        <img [src]="sponsor.logo" [alt]="sponsor.name" loading="lazy">
       </div>
     }
   </div>

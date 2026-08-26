@@ -3,8 +3,11 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
+    "prestart": "npm run media:manifest",
     "start": "ng serve",
+    "prebuild": "npm run media:manifest",
     "build": "ng build",
+    "media:manifest": "node scripts/build-media-manifest.mjs",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:landing-page-cangaia-de-jegue": "node dist/landing-page-cangaia-de-jegue/server/server.mjs"

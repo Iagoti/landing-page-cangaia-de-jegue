@@ -1,6 +1,6 @@
 <header class="header">
   <div class="header__inner wrap">
-    <a href="#top" class="brand" (click)="closeMenu()">
+    <a href="/#top" class="brand" (click)="closeMenu()">
       <img class="brand__logo" src="images/logo.png" alt="Cavalgada Cangaia de Jegue">
     </a>
 
@@ -8,7 +8,7 @@
       @for (link of navLinks; track link.href) {
         <a [href]="link.href" (click)="closeMenu()">{{ link.label }}</a>
       }
-      <a class="btn btn--primary nav__cta" href="#contato" (click)="closeMenu()">Fale Conosco</a>
+      <a class="btn btn--primary nav__cta" href="/#contato" (click)="closeMenu()">Fale Conosco</a>
     </nav>
 
     <button

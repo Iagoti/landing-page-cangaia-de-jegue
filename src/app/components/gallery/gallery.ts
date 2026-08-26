@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 interface GalleryImage {
   src: string;
@@ -7,7 +8,7 @@ interface GalleryImage {
 
 @Component({
   selector: 'app-gallery',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './gallery.html',
   styleUrl: './gallery.css',
 })
